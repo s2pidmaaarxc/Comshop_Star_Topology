@@ -6,7 +6,7 @@ This project implements a star topology for a computer cafe in Cisco Packet Trac
 
 ## Network Topology
 
-![Network topology in Cisco Packet Tracer](topology.jpg)
+![Network topology in Cisco Packet Tracer](topology.jpeg)
 
 The topology is a star with Switch0 at the center. Every PC connects directly to Switch0, and Switch0 connects to Router0. The PCs are grouped into three booths.
 
