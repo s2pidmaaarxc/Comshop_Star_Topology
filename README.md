@@ -41,8 +41,8 @@ Ports Fa0/17 - Fa0/24 and Gig0/2 remain in the default VLAN 1. Gig0/1 on the swi
 ### 1. Create the VLANs
 
 ```
-Switch> enable
-Switch# configure terminal
+Switch> ena
+Switch# conf t
 Switch(config)# vlan 10
 Switch(config-vlan)# name ADMIN
 Switch(config-vlan)# exit
@@ -58,7 +58,7 @@ Switch(config)# end
 ### 2. Assign the access ports to the VLANs
 
 ```
-Switch# configure terminal
+Switch# conf t
 Switch(config)# interface fa0/1
 Switch(config-if)# switchport mode access
 Switch(config-if)# switchport access vlan 10
@@ -99,8 +99,8 @@ VLAN Name                             Status    Ports
 ### 4. Configure the trunk port toward the router
 
 ```
-Switch> enable
-Switch# configure terminal
+Switch> ena
+Switch# conf t
 Switch(config)# interface gi0/1
 Switch(config-if)# switchport mode trunk
 Switch(config-if)# switchport trunk allowed vlan 10,20,30
@@ -130,8 +130,8 @@ Gig0/1      30
 ### 1. Enable the physical interface and create the subinterfaces
 
 ```
-Router> enable
-Router# configure terminal
+Router> ena
+Router# conf t
 Router(config)# interface gi0/0
 Router(config-if)# no shutdown
 Router(config-if)# exit
